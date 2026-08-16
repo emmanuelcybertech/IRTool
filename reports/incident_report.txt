@@ -1,0 +1,57 @@
+IRTool - Incident Response Report
+==================================================
+
+Total threats detected: 4
+
+Severity Summary
+--------------------------------------------------
+Critical: 1
+High: 2
+Medium: 1
+Low: 0
+
+Threat Type Summary
+--------------------------------------------------
+Brute Force Attempt: 2
+Port Scanning: 1
+Privilege Escalation: 1
+
+Detailed Findings
+==================================================
+
+Threat #1
+--------------------------------------------------
+Type: Brute Force Attempt
+Severity: HIGH
+Source: 192.168.1.10
+Timestamp: 2026-08-16 01:20
+Details: Multiple failed login attempts for user admin
+Recommendation: Review authentication logs and investigate repeated login failures.
+
+Threat #2
+--------------------------------------------------
+Type: Brute Force Attempt
+Severity: HIGH
+Source: 192.168.1.10
+Timestamp: 2026-08-16 01:22
+Details: Multiple failed login attempts for user admin
+Recommendation: Review authentication logs and investigate repeated login failures.
+
+Threat #3
+--------------------------------------------------
+Type: Port Scanning
+Severity: MEDIUM
+Source: 192.168.1.10
+Timestamp: 2026-08-16 01:25
+Details: Multiple ports scanned on server
+Recommendation: Investigate the source IP and review network activity for further reconnaissance.
+
+Threat #4
+--------------------------------------------------
+Type: Privilege Escalation
+Severity: CRITICAL
+Source: 192.168.1.10
+Timestamp: 2026-08-16 01:35
+Details: User admin gained elevated privileges
+Recommendation: Immediately investigate the account and review privileged activity.
+
